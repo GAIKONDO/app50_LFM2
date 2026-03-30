@@ -1,0 +1,9 @@
+.DS_Store
+*.gguf
+ai/models/.cache/
+
+# 配布物の巨大バイナリ・成果物（必要なら Git LFS や Releases で別管理）
+dist/LFM2Server_Portable/bin/
+dist/LFM2Server_Portable/libs/
+dist/*.zip
+dist/*.pdf
